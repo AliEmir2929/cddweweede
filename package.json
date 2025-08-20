@@ -1,0 +1,59 @@
+{
+  "//1": "Fyrix",
+  "//2": "Fyrix",
+  "name": "Fyrix",
+  "version": "0.0.1",
+  "description": "Fyrix",
+  "main": "shard.js",
+  "scripts": {
+    "start": "node shard.js"
+  },
+  "dependencies": {
+    "adapter": "^1.0.0-beta.8",
+    "akaneko": "^5.2.8",
+    "canvas": "^2.11.2",
+    "canvas-constructor": "^7.0.1",
+    "chalk": "^4.1.0",
+    "cleverbot.io": "^1.0.4",
+    "common-tags": "^1.8.0",
+    "croxy-api": "^2.0.3",
+    "croxydb": "^0.0.7",
+    "dblapi.js": "^2.4.1",
+    "dctr-antispam.js": "^0.1.1",
+    "discord-buttons": "^4.0.0-deprecated",
+    "discord-giveaways": "^4.2.1",
+    "discord.js": "^12.5.3",
+    "express": "^4.17.1",
+    "figlet": "^1.6.0",
+    "hastebin-gen": "^2.0.5",
+    "jimp": "^0.12.1",
+    "moment": "^2.26.0",
+    "moment-duration-format": "^2.3.2",
+    "ms": "^2.1.2",
+    "node-fetch": "^2.6.1",
+    "node-superfetch": "^0.3.3",
+    "orio.db": "^3.1.2",
+    "parse-ms": "^2.1.0",
+    "quick.db": "^7.1.1",
+    "rastgelekelime": "^2.0.2",
+    "request": "^2.88.2",
+    "simple-youtube-api": "^5.2.1",
+    "snekfetch": "^4.0.4",
+    "steam-provider": "^0.3.2",
+    "superagent": "^8.1.2",
+    "wio.db": "^4.0.9",
+    "ytdl-core": "^4.11.5"
+  },
+  "engines": {
+    "node": "12.x"
+  },
+  "repository": {
+    "url": "https://glitch.com/edit/#!/hello-express"
+  },
+  "license": "MIT",
+  "keywords": [
+    "node",
+    "glitch",
+    "express"
+  ]
+}
